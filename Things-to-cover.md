@@ -7,6 +7,7 @@ This is a running document of things that one needs to know. After the list is c
 * Be able to list a version of react that you are comfortable with. 
 * functional component vs. stateful component
 * Redux. Why do we want it? Clearly explain the pattern.
+* Know what flux means. 
 * Lifecycle methods. Be able to explain [this](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/) diagram cold. As in, you can rattle off all the methods and what they do in your sleep.
 * Be able to explain why the "will" lifecycle methods were removed in React 16.
 * Be able to explain the context API, and how it related to Redux. (implementing them is considered bonus)
