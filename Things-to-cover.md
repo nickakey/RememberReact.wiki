@@ -11,5 +11,6 @@ This is a running document of things that one needs to know. After the list is c
 * Be able to explain why the "will" lifecycle methods were removed in React 16.
 * Be able to explain the context API, and how it related to Redux. (implementing them is considered bonus)
 * Be able to explain hooks at a high level. (implementing them is considered bonus)
-* Declarative vs Imperative cold (How to remember which one is which? Need nmeonic)
- 
+* Declarative vs Imperative cold (How to remember which one is which? Need mnmeonic)
+* Unidirectional data flow
+* Talk about virtual dom
