@@ -16,3 +16,13 @@ This is a running document of things that one needs to know. After the list is c
     * It's IMPERATIVE that you do it THIS way... I declare bankruptcy!! (But don't know how it's going to be done)
 * Unidirectional data flow
 * Talk about virtual dom
+
+## REDUX
+
+What are the reasons we'd want to use redux?
+Define
+* Actions 
+* Reducers
+* Dispatch
+* State tree
+* Action creators
